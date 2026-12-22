@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>SHOPPING</h1>
+    <input type="text" id="item">enter items<br>
+    <input type="number" id="price">enter price<br>
+    <input type="number" id="quantity">enter quantity<br>               
+    <button onclick="list()">enter</button>
+    <table  border="1" id="ta"></table>
+    <p id="display"></p>
+
+
+    <script>
+
+        let items=[];
+        function list(){
+            let name = document.getElementById("item").value
+            let price = document.getElementById("price").value
+            let quantity = document.getElementById("quantity").value
+            let ta = document.getElementById("ta")
+            ta.innerHTML = "shopping list"+"<tr><th>items</th><th>price</th><th>quantity</th></tr>"
+            
+            items.push({
+                name:name,
+                price:price,
+                quantity:quantity
+            })
+
+            for(let i=0;i<items.length;i++){
+
+            
+                ta.innerHTML += "<tr>"+
+                            "<td>"+items[i].name+"</td>"+
+                            "<td>"+items[i].price+"</td>"+
+                            "<td>"+items[i].quantity+"</td>"+
+                            "</tr>"
+
+            }
+
+         }
+        </script>
+
+    
+
+
+</body>
+</html>

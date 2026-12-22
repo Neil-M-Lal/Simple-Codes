@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>multiplication</title>
+</head>
+<body>
+<input type="number" id="n">
+<button id="multiply">multiply</button>
+<h2>multiplication table</h2>
+<table id="tab" border="1">
+</table>
+<script>
+     
+
+function multi(){
+    
+    let n=Number(document.getElementById("n").value)
+    
+    let tab=document.getElementById("tab")
+    tab.innerHTML="<tr><th>method</th><th>answer</th></tr>"
+    for (let i=0;i<=10;i++){
+        tab.innerHTML+="<tr>"+
+                        "<td>"+i+"x"+n+"</td>"+
+                        "<td>"+(i*n)+"</td>"+
+                        "</tr>"
+
+    }
+}
+
+document.getElementById("n").addEventListener("mouseover", multi);
+</script>
+
+</body>
+</html>

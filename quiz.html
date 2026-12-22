@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html >
+
+
+<head>
+  <title>QUIZ</title>
+</head>
+
+<body>
+ 	<label>what is red and a fruit?</label><br><br>
+ 	<input type="radio" name="a" value="apple">apple
+  	<input type="radio" name="a" value="banana">banana
+  	<input type="radio" name="a" value="pineapple">pineapple
+  	<br><br>
+	<label>what is yellow and a fruit?</label><br><br>
+    <input type="radio" name="b" value="apple">apple
+    <input type="radio" name="b" value="banana">banana
+    <input type="radio" name="b" value="pineapple">pineapple
+    <br><br>
+    <label>what is yellow and a fruit and spiny?</label><br><br>
+    <input type="radio" name="c" value="apple">apple
+    <input type="radio" name="c" value="banana">banana
+    <input type="radio" name="c" value="pineapple">pineapple<br><br>
+        
+    <button onclick="submitQuiz()">submit</button>
+
+    <h3>Score: </h3>
+    <p id="scoreElement"></p>
+      
+</body>
+<script>
+	function submitQuiz(){
+        let score = 0;
+
+        let a = document.getElementsByName("a")
+        let b= document.getElementsByName("b")
+        let c= document.getElementsByName("c")
+
+        console.log(a)
+
+        if(a[0].checked){
+            score++;
+        }
+        if(b[1].checked){
+            score++;
+        }
+         if(c[2].checked){
+            score++;
+        }
+        
+       
+        document.getElementById("scoreElement").innerHTML = "Score: "+score
+
+    }
+
+</script>
+
+</html>
